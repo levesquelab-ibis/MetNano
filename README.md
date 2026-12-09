@@ -18,17 +18,23 @@
 <img width="2299" height="2164" alt="Flowchart_MetNano_taxonomie_EN_portrait_v1 4" src="https://github.com/user-attachments/assets/fc432567-14ee-431d-bc48-078e0193cf35" />
 
 # Installation:
-`MetNano` and all of its dependencies will be available on bioconda. In the meantime, it is possible to build and use a `MetNano` conda environment with the following commands:
+`MetNano` and all of its dependencies will be available on bioconda. In the meantime, it is possible to build and use a `MetNano` conda environment by following these steps:
+
+1) Download the `MetNano-conda-recipe` repository at https://github.com/levesquelab-ibis/MetNano-conda-recipe
+
+2) Unzip the download repository
+
+3) Use the following command lines to build the conda recipe from the downloaded repository:
 ```
 # Create dedicated MetNano environment
 conda create -n metnano
 conda activate metnano
 
 # Install MetNano from conda recipe
-conda build -c conda-forge -c bioconda conda_recipe_MetNano/
+conda build -c conda-forge -c bioconda MetNano-conda-recipe/
 conda install --use-local metnano -c conda-forge -c bioconda
 ```
-The conda recipe to build `MetNano` will be distributed with the software until available on bioconda.
+The conda recipe to build `MetNano` will be distributed with the software until it is available on bioconda.
 
 # Usage:
 ```
